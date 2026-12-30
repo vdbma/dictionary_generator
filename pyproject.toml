@@ -1,5 +1,5 @@
 [project]
-name = "dictionary-generator-cli"
+name = "dictionary-generator"
 version = "0.1.0"
 description = "CLI to generate Grammalecte JSON dictionaries from a tsv file."
 readme = "README.md"

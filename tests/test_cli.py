@@ -1,4 +1,4 @@
-from dictionary_generator.cli import parse_args, main
+from grammalecte_dictionary_generator.cli import parse_args, main
 import pytest
 import sys
 import os

@@ -1,5 +1,5 @@
 [project]
-name = "dictionary-generator"
+name = "grammalecte-dictionary-generator"
 version = "1.0.0"
 description = "CLI to generate Grammalecte JSON dictionaries from a tsv file."
 readme = "README.md"
@@ -7,7 +7,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
-dgen = "dictionary_generator.cli:main"
+dgen = "grammalecte_dictionary_generator.cli:main"
 
 [dependency-groups]
 dev = [

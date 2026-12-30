@@ -8,3 +8,8 @@ dependencies = []
 
 [project.scripts]
 dgen = "dictionary_generator.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

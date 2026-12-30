@@ -45,4 +45,4 @@ jobs:
 
     - name: Run pytest
       shell: bash
-      run: xvfb-run -a uv run pytest --color=yes
+      run: uv run pytest --color=yes

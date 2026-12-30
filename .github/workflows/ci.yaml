@@ -33,7 +33,8 @@ jobs:
       run: |
         wget https://www.grammalecte.net/zip/Grammalecte-fr-v2.3.0.zip
         unzip Grammalecte-fr-v2.3.0.zip
-        export GRAMMALECTE_DIR="$(pwd)/Grammalecte-fr-v2.3.0"
+      env:
+        GRAMMALECTE_DIR: $(pwd)/Grammalecte-fr-v2.3.0
 
     - name: Set up python
       uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
